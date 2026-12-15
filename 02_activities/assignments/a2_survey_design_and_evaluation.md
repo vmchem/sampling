@@ -40,26 +40,33 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The aim of the anonymized survey will be to gather the reasons for high employee turnover across different departments for entry level and lower level positions. I will attempt to survey former employees by email at the cost of low response rates (convenience sampling), as current employees may not trust the survey to be truly anonymous or may not be employees whose complaints will result in turnover. The aim is to present these result to management- and director-level employees across the company, to advise which areas of company structure or work culture need improvement.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: all entry-level and lower-level employees who have left the company within the last 1 year
+Sampling frame: above-mentioned former employees whose personal emails are listed in HR records
+Sampling units: former employees
+Observational units: former employees
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
+1. From very dissatisfied to very satisfied, how would you characterize your time employed at Company (multiple choice question)
+very dissatisfied, dissatisfied, neutral, satisfied, very satisfied
+2. From very unlikely to very likely, would you apply for an open position in your former department at Company (multiple choice question)
+very  unlikely, unlikely, neutral, likely, very likely
+3. From very unlikely to very likely, would you apply for an open position in another department at Company (multiple choice question)
+very  unlikely, unlikely, neutral, likely, very likely
+4. From the following options, select 3 in any order that lead to you leaving your role at Company (multiple choice)
+compensation, benefits, working hours, work technical difficulty, work culture, found better role, management conflict, coworker conflict, in-office work requirements, lack of professional development opportunities, lack of challenge, other
+5. (OPTIONAL RESPONSE) If you selected "other" and are willing to share, indicate the reason in the space provided.
+6. (OPTIONAL RESPONSE) If you have any comments about the circumstances of your departure from Company, please respond in the space provided. We are seeking to understand how conditions can be improved for current and future employees at Company, so any comment is welcome.
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
