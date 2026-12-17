@@ -21,19 +21,7 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type
-2. Sample size
-3. Target population
-4. Sampling frame
-5. Survey mode(s) 
-6. Timeline
-7. Response rate
-8. Weights
-9. Data processing
-10. Cleaning, imputation, etc
-11. Sources of error
-12. Limitations, known biases, etc
-13. Link to documentation and any additional sources used
+
 
 
 # Your Changes
@@ -44,7 +32,7 @@ The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-The aim of the anonymized survey will be to gather the reasons for high employee turnover across different departments for entry level and lower level positions. I will attempt to survey former employees by email at the cost of low response rates (convenience sampling), as current employees may not trust the survey to be truly anonymous or may not be employees whose complaints will result in turnover. The aim is to present these result to management- and director-level employees across the company, to advise which areas of company structure or work culture need improvement.
+The aim of the anonymized survey will be to gather the reasons for high employee turnover across different departments for entry level and lower level positions. I will attempt to survey former employees by email at the cost of low response rates (convenience sampling), as current employees may not trust the survey to be truly anonymous, or may not be employees whose complaints will result in turnover. The aim is to present these results to management- and director-level employees across the company, to advise which areas of company structure or work culture need improvement.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
@@ -57,16 +45,35 @@ Observational units: former employees
 
 Your 5-10 question survey:
 ```
+The following survey seeks to identify the reasons behind recent turnover rates at Company. Your responses will remain anonymous, and will be presented in aggregate to ensure individual privacy.
+
 1. From very dissatisfied to very satisfied, how would you characterize your time employed at Company (multiple choice question)
-very dissatisfied, dissatisfied, neutral, satisfied, very satisfied
+[]very dissatisfied, []dissatisfied, []neutral, []satisfied, []very satisfied
+
 2. From very unlikely to very likely, would you apply for an open position in your former department at Company (multiple choice question)
-very  unlikely, unlikely, neutral, likely, very likely
+[]very unlikely, []unlikely, []neutral, []likely, []very likely
+
 3. From very unlikely to very likely, would you apply for an open position in another department at Company (multiple choice question)
-very  unlikely, unlikely, neutral, likely, very likely
-4. From the following options, select 3 in any order that lead to you leaving your role at Company (multiple choice)
-compensation, benefits, working hours, work technical difficulty, work culture, found better role, management conflict, coworker conflict, in-office work requirements, lack of professional development opportunities, lack of challenge, other
+[]very  unlikely, [] unlikely, [] neutral, [] likely, [] very likely
+
+4. From the following options, select up to 3 in any order that lead to you leaving your role at Company (multiple choice)
+[]compensation
+[]benefits
+[]working hours
+[]work technical difficulty
+[]work culture
+[]found better role
+[]management conflict
+[]coworker conflict
+[]in-office work requirements
+[]lack of professional development opportunities
+[]lack of challenge
+[]other
+
 5. (OPTIONAL RESPONSE) If you selected "other" and are willing to share, indicate the reason in the space provided.
+
 6. (OPTIONAL RESPONSE) If you have any comments about the circumstances of your departure from Company, please respond in the space provided. We are seeking to understand how conditions can be improved for current and future employees at Company, so any comment is welcome.
+
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
@@ -78,7 +85,19 @@ compensation, benefits, working hours, work technical difficulty, work culture, 
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: survey with cross-sectional design. Specifically, stratified probability sampling, with stratification on province/census metropolitan area. A two-stage sampling is conducted, with PSUs being grouped phone numbers, and SSUs being individual people.
+2. Sample size: 50,000 units were selected, 40,000 invitation letters for the survey distributed. Expected 24,000 responses.
+3. Target population: all people aged 15+ living in the provinces of Canada, excluding full-time residents of institutions.
+4. Sampling frame: combined landline and cellphone numbers from Census and administrative sources. Sampling units are groups of one or several phone numbers associated with one address
+5. Survey mode(s): electronic questionnaire  
+6. Timeline: 2018-09-04 to 2018-12-28
+7. Response rate: 41.9%
+8. Weights: i) the number of people represented by one person's response (WGHT_PER) ii)bootstrap weights for variance estimation iii) weights for certain characteristics (ex: age-sex groups).
+9. Data processing: manual and automatic edits (family, consistency, and flow edits). Quality evaluation included analysis of change over time, estimate verification through cross-tabulation, and confrontation with other similar data sources.
+10. Cleaning, imputation, etc: all imputations were made using donor records selected through a score function; it was carried out in 9 steps, imputing personal and family income, formal volunteering varibles, informal volunteering variables, and imputing variables in donation file and solicitation methods. Personal income data was not surveyed, but derived from tax data.
+11. Sources of error: sampling error was estimated using bootstrapped weights, significant to 95% confidence level. Other errors noted include non-response error, coverage error (imperfect coverage, ex: households without telephones)
+12. Limitations, known biases, etc: biases are stated as expected to be small; the questionnaire is stated to be well-tested with a proven methodology.
+13. Link to documentation and any additional sources used https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234 
 ```
 
 ## Rubric
